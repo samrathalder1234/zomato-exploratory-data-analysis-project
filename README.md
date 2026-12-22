@@ -1,5 +1,11 @@
 # 🍽️ Zomato Data Analysis Project Using Python | Complete EDA Project
 
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4c72b0)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
 An end-to-end **Exploratory Data Analysis (EDA)** of Zomato restaurant data using Python and Jupyter Notebook. The project cleans the raw data, then answers **10 business questions** about customer preferences, ratings, voting patterns, ordering behaviour and spending trends.
 
 ---
@@ -92,10 +98,6 @@ Four cleaning steps were carried out before the analysis:
 3. **Renamed the cost column** from `approx_cost(for two people)` to `approx_cost`.
 4. **Checked for missing values and duplicates.** Result: 0 missing values and 0 duplicate rows.
 
-![Rate conversion code](images/code_rate.png)
-
-![Column cleaning and data quality checks](images/code_clean.png)
-
 > **Note:** The restaurant "Onesta" appears twice under two different restaurant types, so it is not flagged as a duplicate row (145 unique names across 148 records).
 
 ---
@@ -103,8 +105,6 @@ Four cleaning steps were carried out before the analysis:
 ## 🔍 Analysis and Results
 
 ### Q1. Votes by restaurant type
-
-![Votes by type code](images/code_q1.png)
 
 | Restaurant type | Total votes |
 |---|---|
@@ -177,8 +177,6 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 
 ### Q9. Online vs offline ratings
 
-![Order mode code](images/code_q9.png)
-
 | Order mode | Average rating |
 |---|---|
 | Online | 3.86 |
@@ -189,8 +187,6 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 **Insight:** Restaurants that accept online orders are rated clearly higher.
 
 ### Q10. Offline-ordering records by restaurant type
-
-![Pivot table code](images/code_q10.png)
 
 | Restaurant type | Offline | Online |
 |---|---|---|
@@ -263,7 +259,7 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 ```
 ├── Zomato_EDA_Project.ipynb   # Main analysis notebook
 ├── zomato_data.csv            # Dataset
-├── images/                    # Charts and code screenshots used in this README
+├── images/                    # Charts used in this README
 └── README.md                  # Project documentation
 ```
 
@@ -281,7 +277,7 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 
 ## 👤 Author
 
-**Samrat Halder**
-[LinkedIn](https://www.linkedin.com/in/samrathalder) · [GitHub](https://github.com/samrathalder1234)
+**Your Name**
+[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
 
 ⭐ If you found this project useful, consider giving the repository a star!
