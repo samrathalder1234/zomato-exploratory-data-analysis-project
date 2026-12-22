@@ -119,8 +119,6 @@ Four cleaning steps were carried out before the analysis:
 
 Only **8 of 148 restaurants (about 5%)** offer table booking.
 
-![Table booking pie chart](images/q2_pie.png)
-
 ### Q3. Top 5 restaurants by votes
 
 | Restaurant | Votes |
@@ -131,13 +129,9 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 | Onesta (second listing) | 2,556 |
 | Kabab Magic | 1,720 |
 
-![Top 5 restaurants bar chart](images/q3_bar.png)
-
 **Insight:** Onesta appears twice because it is listed under two types, so only four distinct restaurants are in the top five.
 
 ### Q4. Relationship between ratings and votes
-
-![Ratings vs votes scatter plot](images/q4_scatter.png)
 
 **Insight:** There is a weak positive pattern. Restaurants rated below about 3.5 almost always have very few votes, while those with the most votes (above 1,500) are all rated 4.1 or higher. Many highly rated restaurants still have few votes, so a high rating does not guarantee high engagement.
 
@@ -154,13 +148,9 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 
 ### Q6. Restaurant type customers order from most
 
-![Count plot by restaurant type](images/q6_count.png)
-
 **Insight:** Dining dominates with 110 of 148 records (Cafes 23, Other 8, Buffet 7). This is based on the number of listings per type, not individual order counts.
 
 ### Q7. Most common ratings
-
-![Rating distribution histogram](images/q7_hist.png)
 
 **Insight:** Ratings are roughly bell-shaped, peaking around 3.8 to 4.0. The single most frequent rating is 3.8 (19 restaurants). Most restaurants fall between 3.2 and 4.2.
 
@@ -182,8 +172,6 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 | Online | 3.86 |
 | Offline | 3.49 |
 
-![Box plot of ratings by order mode](images/q9_box.png)
-
 **Insight:** Restaurants that accept online orders are rated clearly higher.
 
 ### Q10. Offline-ordering records by restaurant type
@@ -194,8 +182,6 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 | Cafes | 8 | 15 |
 | Buffet | 3 | 4 |
 | Other | 2 | 6 |
-
-![Heatmap of restaurant type and order mode](images/q10_heat.png)
 
 **Insight:** Dining is the only type where offline ordering dominates. Cafes, Buffet and Other lean towards online.
 
@@ -259,7 +245,6 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 ```
 ├── Zomato_EDA_Project.ipynb   # Main analysis notebook
 ├── zomato_data.csv            # Dataset
-├── images/                    # Charts used in this README
 └── README.md                  # Project documentation
 ```
 
