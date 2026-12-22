@@ -263,6 +263,6 @@ Only **8 of 148 restaurants (about 5%)** offer table booking.
 ## 👤 Author
 
 **Your Name**
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/samrathalder) · [GitHub](https://github.com/samrathalder1234)
 
 ⭐ If you found this project useful, consider giving the repository a star!
